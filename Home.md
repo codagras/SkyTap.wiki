@@ -23,7 +23,7 @@ There are many great sensors out there for measuring our environment but many of
 
 ![Signal Example](https://github.com/codagras/SkyTap/blob/master/Images/SignalEx.png)
 
-
-
 ### Step 3: Decode signal
+* This is the tricky part.  If you happen to be using the same sensor as me, congrats, I've already done the decoding for you. Otherwise, you'll need to determine how your sensor transmits the data.  Again, I found [RaysHobby.net](https://rayshobby.net/reverse-engineer-wireless-temperature-humidity-rain-sensors-part-1/) very helpful with this.  I'll describe my process for doing this to help. First, you will need to write out the signal in 1's and 0's. For my station, the first 4 'high' signals are for syncing (recognizing the sensor) and the actual transmission starts after that. 1's are usually a long 'high' followed by a short 'low'. 0's are the opposite.  See my example:
+ 
 
