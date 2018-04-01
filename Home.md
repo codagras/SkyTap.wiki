@@ -19,7 +19,7 @@ There are many great sensors out there for measuring our environment but many of
 ### Step 2: Test the receiver and find your wireless sensor
 * Turn on your wireless sensor and make sure it's working (it helps to check the original display it's sending to).
 * Use the simple python program Sniffer.py to record and plot a period of 433 Mhz signal.  If it's working your plot will be really messy looking with values going between 0 and 1 (I adapted this from someone else, once I remember I will reference them; I'm also working on a new version to search out the sensor's signal)
-* Once your receiver is working and you can plot a signal you need to locate the part of the signal you are interested in, the sensors signal.  Compared to the rest of the signal it should be pretty consistent, with regular periods the signal is low or high (0 or 1). [RaysHobby.net](https://rayshobby.net/reverse-engineer-wireless-temperature-humidity-rain-sensors-part-1/) has some useful insight.  The signal from my acurite signal looks like this (it's repeated twice):
+* Once your receiver is working and you can plot a signal you need to locate the part of the signal you are interested in, the sensors signal.  Compared to the rest of the signal it should be pretty consistent, with regular periods of low or high (0 or 1). [RaysHobby.net](https://rayshobby.net/reverse-engineer-wireless-temperature-humidity-rain-sensors-part-1/) has some useful insight.  The signal from my acurite signal looks like this (it's repeated twice):
 
 ![Signal Example](https://github.com/codagras/SkyTap/blob/master/Images/SignalEx.png)
 
