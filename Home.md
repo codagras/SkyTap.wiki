@@ -7,6 +7,8 @@ There are many great sensors out there for measuring our environment but many of
 * BME 280 Pressure Temperature Humidity Sensor ([Amazon](https://www.amazon.com/gp/product/B0118XCKTG/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)) - For indoor measurements
 * Acurite Weather Center model #00639W - For outdoor temperature, humidity, and wind speed
 
+![Materials](https://github.com/codagras/SkyTap/blob/master/Images/IMG_1562.JPG)
+
 ### Step 1: Set up your Pi
 * Download and install the latest version of Raspbian
 * I completed everything by remote SSH from my laptop but I suppose you could hook up a monitor and keyboard.
