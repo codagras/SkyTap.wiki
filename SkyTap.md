@@ -14,6 +14,7 @@ There are many great sensors out there for measuring our environment but many of
 * Hook up the breadboard and wireless receiver module.  Supply 3V to power the receiver (even though it may say 5V, 5V will damage the GPIO pins).  I connected the data pin to GPIO23.  And finally, ground to ground.
 
 ### Step 2: Test the receiver and find your wireless sensor
+* Use the simple python program Sniffer.py to record and plot a period of 433 Mhz signal.  If it's working your plot will be really messy looking with values going between 0 and 1.
 
 
 ### Step 3: Decode signal
