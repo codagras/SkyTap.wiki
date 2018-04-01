@@ -1,1 +1,20 @@
-There are many great sensors out there for measuring our environment but many of these only send data to a display for viewing without storing the data or making further use of it. This project uses a raspberry pi and python to intercept 433mHz weather data, store it, and display it on a local webserver. While these programs are set up for a specific sensor, the process can be used for innumerable sensor applications.
+There are many great sensors out there for measuring our environment but many of these only send data to a display for viewing without storing the data or making further use of it. This project uses a raspberry pi and python to intercept 433mHz weather data, store it, and display it on a local web-server. While these programs are set up for a specific sensor, the process can be used for innumerable sensor applications.
+
+### Materials I'm using:
+* Raspberry Pi 3 Model B running Raspbian
+* Solderless Breadboard + jumper cables + ribbon cable ([Amazon](https://www.amazon.com/gp/product/B01LYN4J3B/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1))
+* 433 Mhz Superheterodyne Wireless Receiver Module ([Amazon](https://www.amazon.com/gp/product/B06XHJMC82/ref=oh_aui_detailpage_o07_s00?ie=UTF8&psc=1))
+* BME 280 Pressure Temperature Humidity Sensor ([Amazon](https://www.amazon.com/gp/product/B0118XCKTG/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)) - For indoor measurements
+* Acurite Weather Center model #00639W - For outdoor temperature, humidity, and wind speed
+
+### Step 1: Set up your Pi
+* Download and install the latest version of Raspbian
+* I completed everything by remote SSH from my laptop but I suppose you could hook up a monitor and keyboard.
+* Many python libraries are required and may need installed as you go.
+* Hook up the breadboard and wireless receiver module.  Supply 3V to power the receiver (even though it may say 5V, 5V will damage the GPIO pins).  I connected the data pin to GPIO23.  And finally, ground to ground.
+
+### Step 2: Test the receiver and find your wireless sensor
+
+
+### Step 3: Decode signal
+
