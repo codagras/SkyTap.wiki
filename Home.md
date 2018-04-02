@@ -28,7 +28,11 @@ There are many great sensors out there for measuring our environment but many of
 
 ![Signal to Binary](https://github.com/codagras/SkyTap/blob/master/Images/SignalToBinary.jpg)
 
-So the 'transmission' section of the signal lends 8 bytes of binary. Next, I recorded a good number of signals and compared the different bytes to the temperature, humidity and wind that was actually displayed.  This allowed me to figure out which bytes corresponded to the different variables.
+So the 'transmission' section of the signal lends 8 bytes of binary. Next, I recorded a good number of signals and compared the different bytes to the temperature, humidity and wind that was actually displayed.  This allowed me to figure out which bytes corresponded to the different variables (note: there are parity bits at the beginning of each byte for error checking. The humidity byte did not use a parity bit so that humidity could go up to 100).
+
+![Decode Signal](https://github.com/codagras/SkyTap/blob/master/Images/Signal_Decode.jpg)
+
+As you can see, humidity and wind were pretty simple.  Converting binary to base 10 gave the relative humidity (%) and wind speed (mph).   For temperature, I plotted the base 10 value against the actual temperature value in excel and found the relationship.
 
 
  
