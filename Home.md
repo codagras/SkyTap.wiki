@@ -24,7 +24,7 @@ There are many great sensors out there for measuring our environment but many of
 ![Signal Example](https://github.com/codagras/SkyTap/blob/master/Images/SignalEx.png)
 
 ### Step 3: Decode signal
-* This is the tricky part.  If you happen to be using the same sensor as me, congrats, I've already done the decoding for you. Otherwise, you'll need to determine how your sensor transmits the data.  Again, I found [RaysHobby.net](https://rayshobby.net/reverse-engineer-wireless-temperature-humidity-rain-sensors-part-1/) very helpful with this.  I'll describe my process for doing this to help. First, you will need to write out the signal in 1's and 0's. For my station, the first 4 'high' signals are for syncing (recognizing the sensor) and the actual transmission starts after that. 1's are usually a long 'high' followed by a short 'low'. 0's are the opposite.  See my example:
+* This is the tricky part.  If you happen to be using the same sensor as me, congrats, I've already done the decoding for you and you can skip this section. Otherwise, you'll need to determine how your sensor transmits the data.  Again, I found [RaysHobby.net](https://rayshobby.net/reverse-engineer-wireless-temperature-humidity-rain-sensors-part-1/) very helpful with this.  I'll describe my process for doing this to help. First, you will need to write out the signal in 1's and 0's. For my station, the first 4 'high' signals are for syncing (recognizing the sensor) and the actual transmission starts after that. 1's are usually a long 'high' followed by a short 'low'. 0's are the opposite.  See my example:
 
 ![Signal to Binary](https://github.com/codagras/SkyTap/blob/master/Images/SignalToBinary.jpg)
 
@@ -32,7 +32,9 @@ So the 'transmission' section of the signal lends 8 bytes of binary. Next, I rec
 
 ![Decode Signal](https://github.com/codagras/SkyTap/blob/master/Images/Signal_Decode.jpg)
 
-As you can see, humidity and wind were pretty simple.  Converting binary to base 10 gave the relative humidity (%) and wind speed (mph).   For temperature, I plotted the base 10 value against the actual temperature value in excel and found the relationship.
+As you can see, humidity and wind were pretty simple.  Converting binary to base 10 gave the relative humidity (%) and wind speed (mph).   For temperature, I plotted the base 10 value against the actual temperature value in excel and found the relationship.  You can see that 180 corresponds to about 74.9 F.
+
+![decode temperature](https://github.com/codagras/SkyTap/blob/master/Images/decode_temp.png)
 
 
  
