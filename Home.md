@@ -32,9 +32,11 @@ So the 'transmission' section of the signal lends 8 bytes of binary. Next, I rec
 
 ![Decode Signal](https://github.com/codagras/SkyTap/blob/master/Images/Signal_Decode.jpg)
 
-As you can see, humidity and wind were pretty simple.  Converting binary to base 10 gave the relative humidity (%) and wind speed (mph).   For temperature, I plotted the base 10 value against the actual temperature value in excel and found the relationship.  You can see that 180 corresponds to about 74.9 F.
+As you can see, humidity and wind were pretty simple.  Converting binary to base 10 gave the relative humidity (%) and wind speed (mph).   For temperature, I plotted the base 10 value against the actual temperature value in excel and found the relationship.  You can see that 180 corresponds to about 74.9 F using tempF = 0.1x + 56.891.
 
 ![decode temperature](https://github.com/codagras/SkyTap/blob/master/Images/decode_temp.png)
+
+### Step 4: Edit SkyTap.py
 
 
  
