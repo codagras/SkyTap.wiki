@@ -37,6 +37,14 @@ As you can see, humidity and wind were pretty simple.  Converting binary to base
 ![decode temperature](https://github.com/codagras/SkyTap/blob/master/Images/decode_temp.png)
 
 ### Step 4: Edit SkyTap.py
+Here I list sections of code in SkyTap.py that you may or may not need to edit. Look for these commented headings:
+* Search for sync signal (usually a long high) - This is my first pass through the recorded signals to locate the sync signal.  In my case I search for a high signal that is longer than 90 (printing dx gives the length of of each high signal, my first value was usually around 100)
+* Confirm sync - In this second pass, I check the rest of the sync signal which is 3 high signals between 15 and 30 in length.  Then I make sure the entire length of the signal (65 bits) has no big gaps by ignoring transmissions where low signal lengths (dy) that surpasses 35.
+*  Convert confirmed signals to Binary - By displaying high signal lengths (dx) I picked a length that was between the length of a 1 and 0.  In my case 10 so that any high signal length less than 10 becomes a 0 and a signal length longer than 10 becomes a 1.  As another check, I pointed to the location of the sensor id and manually entered the correct id into the code at `if check == [1, 1, 0, . . . . ]`
+* This section identifies the bits for temp, hum and wspd - Last, you need to point to the binary values of relative humidity, temperature (two parts in my case), and wspd (or whatever you sensor measures).
+* Given humidity, temperature, and wind speed, the rest of the code calculates derived variables, saves the data into the data folder and displays data at http://localhost:8000 (using SimpleServer.py).  You can change specific behaviors by editing values within the settings section.  SkyTap will continue to listen and decode any received signal until it finds a good signal then will rest until the log interval has passed.  Each time data is logged, indoor temperature, humidity, and pressure is retrieved from the BME280 chip.  When SkyTap does not successfully retrieve one or more variables, they are logged as -999.
+
+
 
 
  
